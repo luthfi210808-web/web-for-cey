@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Untuk kamu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="pembuka">
+    <button id="amplop" aria-label="Buka surat"><span>💌</span></button>
+    <p>Ketuk untuk membuka</p>
+  </section>
+
+  <div id="bunga" aria-hidden="true"></div>
+
+  <main id="halaman" hidden>
+    <section class="bab">
+      <h1>Untukmu, <span id="nama"></span></h1>
+      <div class="kaset">
+        <div class="label">I Wanna Be Yours</div>
+        <div class="jendela"><i class="roda"></i><i class="roda"></i></div>
+      </div>
+      <div class="trek">
+        <div><strong>I Wanna Be Yours</strong><small>Arctic Monkeys</small></div>
+        <button id="putar" aria-label="Putar lagu">▶</button>
+      </div>
+      <article class="catatan"><p id="surat"></p></article>
+    </section>
+    <div id="cerita"></div>
+    <section class="bab tanya" hidden>
+      <h2 id="pertanyaan"></h2>
+      <button data-jawab="ya">Iya, aku mau</button>
+      <button data-jawab="tidak">Kita temenan dulu ya</button>
+      <p id="balasan" aria-live="polite"></p>
+      <a id="kirim" target="_blank" rel="noopener" hidden>Kirim jawabanmu lewat WhatsApp</a>
+    </section>
+    <button id="lanjut">Lanjut</button>
+  </main>
+
+  <div id="pemutar" hidden></div>
+  <script src="script.js"></script>
+</body>
+</html>
